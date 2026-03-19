@@ -1,0 +1,16 @@
+# Environments
+venv/
+__pycache__/
+.env
+
+# Datasets
+flickr8k/
+data/
+
+# Large Model & Feature Files
+*.keras
+*.h5
+features.pkl
+
+# Documents
+*.docx
