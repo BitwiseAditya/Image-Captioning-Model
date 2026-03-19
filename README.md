@@ -1,5 +1,5 @@
 The deployment of automated image captioning systems on edge devices is often hindered by the high computational demands of state-of-the-art Deep Learning models. 
-This paper presents a lightweight, image-to-text translation framework designed specifically for resource-constrained environments using the Flickr8k dataset.
+This project presents a lightweight, image-to-text translation framework designed specifically for resource-constrained environments using the Flickr8k dataset.
 By integrating a MobileNetV2-based encoder—characterized by inverted residual blocks—with an LSTM-driven sequence processor, the proposed system achieves a 1280-dimensional
 feature extraction with significantly reduced floating-point operations (FLOPs). A "Merge" architecture is utilized to facilitate late fusion of visual and linguistic features, 
 ensuring the model remains computationally efficient during inference. Experimental results demonstrate that implementing Beam Search (k=5) with length normalization yields 
