@@ -19,3 +19,5 @@ candidate sequences allows the model to better handle long-range dependencies an
 Our model achieves a BLEU-4 score of 0.1631. While heavier state-of-the-art models (such as InceptionV3-based architectures )often reach scores of 0.18–0.20 on Flickr8k, 
 they utilize encoders with ~24 million parameters. In contrast, our MobileNetV2 encoder utilizes only 3.5 million parameters, making it approximately 85% lighter. 
 This result demonstrates that our approach successfully generates intelligible captions while remaining lightweight enough for potential deployment on mobile or edge devices.
+
+Built by : Vidhi Upadhyay and Aditya Jugran 
